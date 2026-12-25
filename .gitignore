@@ -1,0 +1,25 @@
+# Compilação e dados salvos do jogador
+/build/
+/out/
+/.vs/
+/.vscode/
+craque.txt
+campanha.txt
+
+# Python e camadas intermediárias dos exportadores
+__pycache__/
+*.pyc
+/previas/hd/
+/previas/pixel/camadas/
+
+# Estudos antigos, só na máquina local
+/PROMPT-claude-code.md
+/referencias/favela*
+/referencias/route.py
+/referencias/maraca.py
+/referencias/maracana-noite-gol.jpg
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

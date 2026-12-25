@@ -1,0 +1,11 @@
+# celula 128x120, pe em 64,112
+# animacao linha quadros fps passada_px (passada > 0: quadro avanca pela distancia)
+parado 0 6 7 0.0
+corrida 1 10 0 78.5
+chute 2 6 14 0.0
+pulo 3 4 0 0.0
+carrinho 4 3 12 0.0
+puxar 5 2 8 0.0
+dor 6 2 8 0.0
+queda 7 4 10 0.0
+comemora 8 8 9 0.0
